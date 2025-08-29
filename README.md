@@ -1,2 +1,2 @@
 # SmolMalloc
-A simple self-made malloc
+A simple self-made malloc with C++
